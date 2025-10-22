@@ -12,7 +12,6 @@ build/1panel-core
 */.DS_Store
 
 # VS Code
-.vscode
 *.project
 *.factorypath
 __debug*
@@ -63,3 +62,5 @@ cmd/server/fileList.txt
 
 core/.golangci.yml
 agent/.golangci.yml
+config.bat
+node_modules
